@@ -169,24 +169,19 @@
           ("r" . agent-recall-resume)          ; 過去のセッションを再開
           ("i" . agent-recall-reindex))        ; 索引を作り直す
   :custom
-  (agent-recall-search-paths '("~/src"))
+  (agent-recall-search-paths '("~/src" "~/.emacs.d"))
   (agent-recall-index-file
     (expand-file-name "data/agent-recall-index.eld" user-emacs-directory))
   (agent-recall-metadata-file
     (expand-file-name "data/agent-recall-metadata.el" user-emacs-directory))
-  (agent-recall-search-function 'consult-ripgrep)
-  (agent-recall-browse-sort 'modified-desc))
 
-(use-package agent-recall
-  :ensure t
-  :config
-  (setq agent-recall-search-paths '("~/src" "~/.emacs.d"))
   ;; Search backend
   ;; consult-ripgrep (requires ripgrep + vertico/consult)
-  (setq agent-recall-search-function 'consult-ripgrep)
+  (agent-recall-search-function 'consult-ripgrep)
+
   ;; Browse sort order
   ;; Most recently modified first (recommended — resumed sessions float to top)
-  (setq agent-recall-browse-sort 'modified-desc))
+  (agent-recall-browse-sort 'modified-desc))
 
 (provide '50-llm)
 ;;; 50-llm.el ends here
