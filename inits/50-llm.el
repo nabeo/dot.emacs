@@ -136,17 +136,6 @@
       nil))
   )
 
-(use-package agent-shell-workspace
-  :ensure t
-  :vc (:url "https://github.com/gveres/agent-shell-workspace")
-  :init
-  ;; サイドバーの各行にはバッファ名の " @ " より後ろ（プロジェクト名）が出る。
-  ;; 既定の 24 桁だと長いリポジトリ名が切れるので少し広げる
-  (setq agent-shell-workspace-sidebar-width 32)
-  :bind (:map tab-prefix-map
-          ;; C-z C-z で編集タブと Agents タブを行き来する
-          ("C-z" . agent-shell-workspace-toggle)))
-
 (use-package agent-shell-attention
   :ensure t
   :vc (:url "https://github.com/ultronozm/agent-shell-attention.el")

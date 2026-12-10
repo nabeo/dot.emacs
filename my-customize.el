@@ -6,9 +6,9 @@
  '(ignored-local-variable-values '((hcl-indent-level . 4) (hcl-indent-level . 2)))
  '(package-selected-packages
     '(agent-recall agent-shell agent-shell-attention agent-shell-consult
-       agent-shell-workspace bbdb bbdb-vcard chezmoi combobulate
-       command-log-mode company-box company-quickhelp consult-company
-       consult-ghq consult-git-log-grep consult-ls-git consult-lsp
+       bbdb bbdb-vcard chezmoi combobulate command-log-mode
+       company-box company-quickhelp consult-company consult-ghq
+       consult-git-log-grep consult-ls-git consult-lsp
        consult-projectile cp5022x dap-mode deck-slides diff-hl direx
        docker docker-compose-mode dockerfile-mode doom-modeline
        doom-themes editorconfig ellama embark-consult envrc
@@ -31,8 +31,6 @@
  '(package-vc-selected-packages
     '((agent-shell-attention :url
         "https://github.com/ultronozm/agent-shell-attention.el")
-       (agent-shell-workspace :url
-         "https://github.com/gveres/agent-shell-workspace")
        (deck-slides :url "https://github.com/zonuexe/deck-slides.el"
          :branch "mster")
        (pgmacs :url "https://github.com/emarsden/pgmacs" :branch
