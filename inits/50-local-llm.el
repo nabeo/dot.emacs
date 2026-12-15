@@ -1,4 +1,4 @@
-;;; 50-llm --- local LLM for Emacs
+;;; 50-local-llm --- local LLM for Emacs
 ;;; Commentary:
 
 ;;; Code:
@@ -107,5 +107,5 @@
   :hook (magit-mode . gptel-magit-install)
   )
 
-(provide '50-llm)
-;;; 50-llm.el ends here
+(provide '50-local-llm)
+;;; 50-local-llm.el ends here
