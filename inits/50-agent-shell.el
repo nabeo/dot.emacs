@@ -7,9 +7,9 @@
   "`my/agent-shell-upgrade' で更新するパッケージのリスト。
 ELPA/MELPA のパッケージと :vc で入れたパッケージを区別せずに並べる。")
 
-;; agent-shell 関連で使用しているパッケージだけを更新する。
 ;; agent-shell で使用している npm パッケージを更新したときに agent-shell 側も追従させる必要がある。
 (defun my/agent-shell-upgrade ()
+  "agent-shell 関連で使用しているパッケージだけを更新する。"
   (interactive)
   (package-refresh-contents)
   (dolist (name my/agent-shell-upgrade-packages)
